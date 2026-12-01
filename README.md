@@ -65,6 +65,7 @@ Fleet-Maintenance-Analytics/
 - **Power BI:** interactive dashboard
 - **Jupyter Notebooks** in VS Code
 
+
 ## Key Findings
 
 *To be added after the analysis is complete.*
@@ -75,17 +76,9 @@ Fleet-Maintenance-Analytics/
 - Model output is decision support, not proof.
 - Results apply only to trucks present in the repair data.
 
-## Getting Started
-
-```bash
-git clone https://github.com/MuhammedSameh77/Fleet-Maintenance-Analytics.git
-cd Fleet-Maintenance-Analytics
-pip install -r requirements.txt
-```
-
 ## Team
 
 - Muhammed Sameh
 - Hager Gomaa
-- Adma Mohamed
+- Adam Mohamed
 - Ahmed Nabil
